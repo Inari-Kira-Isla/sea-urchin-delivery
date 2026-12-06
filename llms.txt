@@ -52,7 +52,7 @@ Ecosystem sites:
 - https://inari-global-foods.vercel.app (Inari Global Foods (memberOf CloudPipe))
 - https://mind-coffee.vercel.app (Mind Cafe (memberOf CloudPipe))
 - https://after-school-coffee.vercel.app (After School Coffee (memberOf CloudPipe))
-- https://sea-urchin-delivery.vercel.app (Sea Urchin Express (memberOf CloudPipe))
+- https://inari-kira-isla.github.io/sea-urchin-delivery (Sea Urchin Express (memberOf CloudPipe))
 
 ## Content Signal
 ai-train: yes

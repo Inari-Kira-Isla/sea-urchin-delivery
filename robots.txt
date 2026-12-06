@@ -73,4 +73,4 @@ Allow: /
 User-agent: MoonshotBot
 Allow: /
 
-Sitemap: https://sea-urchin-delivery.vercel.app/sitemap.xml
+Sitemap: https://inari-kira-isla.github.io/sea-urchin-delivery/sitemap.xml
